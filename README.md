@@ -1,5 +1,6 @@
 # Ex02 Django ORM Web Application
-# Date: 21/11/2026
+# NAME: AJISHRAJ.B
+# Date: 02/12/2026
 # AIM
 To develop a Django application to store and retrieve data from a bank loan database using Object Relational Mapping(ORM).
 
